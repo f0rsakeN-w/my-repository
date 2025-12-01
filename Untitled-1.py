@@ -1,6 +1,5 @@
-Print("Hello World")
-print("This is a test.")
-print("Goodbye!")
-print("This is a corrected line.")
+def main():
+    print("Hello, World!")
 
-print("All lines are now correctly formatted.")
+if __name__ == "__main__":
+    main()
